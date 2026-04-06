@@ -1,4 +1,4 @@
-📊 HR Analytics Dashboard – Power BI Project
+# 📊 HR Analytics Dashboard – Power BI Project
 
 This project presents an interactive HR Analytics Dashboard developed using Microsoft Power BI to analyze employee data and workforce trends.
 
